@@ -1,4 +1,4 @@
-# AWS DevOps Project
+### DevOps Project ###
 
 ## Project Overview
 
